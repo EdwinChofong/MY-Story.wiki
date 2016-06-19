@@ -1,0 +1,2 @@
+Welcome to the MY-Story wiki!
+  All you look at me right now "aye Sir" we yelled from underneath our lungs yet the voices of a hundred sounded like that of snake in his ears. His face turned scarlet red like the stripes of many who answered nature's call searching for liberty. like rounds gushing out the cercumference of an M16, we invaded the head but a poor soul was still limping on one leg as the numbers resonated 20, 19 ,10 , 9, 5, 4, 3, 2 , 1 "done sir" we thundered. "Did we make it?" "no Sir" 
